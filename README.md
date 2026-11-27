@@ -12,7 +12,7 @@
 
 ### Experience
 
-- (2026.04 - 2026.12) (주)스페이스뱅크 산학협력 프로젝트 RoboViewX: AI 모델, 백엔드와 관제 웹 설계·구현
+- (2026.04 - 2026.12) (주)스페이스뱅크 산학협력 프로젝트 RoboViewX: AI 모델, 백엔드와 관제 웹 설계·구현, AI·SW중심대학 우수작품 경진대회 최우수상
 - (2026.04 - 현재) GitByte 알고리즘 스터디: 매주 C++ 풀이 발표와 비교 · [스터디 기록](https://docs.google.com/document/d/1dGMls-M6DGa5-z1quWHFi9asdIWO8GksuTnR-v3uydg/edit)
 - (2024.04 - 2026.01) 대한민국 공군 병장 전역
 - (2023.03 - 2024.01) SCAR 자율주행 동아리 부원
@@ -27,10 +27,11 @@
 
 | 프로젝트 | 소개와 한 일 | 기술 |
 | --- | --- | --- |
-| **RoboViewX** | Unitree Go2 사족보행 로봇을 활용한 음향·영상 침입 탐지 프로젝트입니다. (주)스페이스뱅크 산학협력 5인 팀에서 AI 모델, 백엔드, 관제 웹을 같이 설계하고 구현했습니다. 학습용 음원을 모으고 1·2차 검수해 AI팀에 넘기는 라벨링 웹을 만들었습니다. 현장 음향·영상 연동 평가에서 팀은 침입 21건을 모두 탐지했습니다. 소스코드 비공개. | FastAPI, PostgreSQL, MinIO, Docker |
+| **RoboViewX** | Unitree Go2 사족보행 로봇을 활용한 음향·영상 침입 탐지 프로젝트입니다. (주)스페이스뱅크 산학협력 5인 팀에서 AI 모델, 백엔드, 관제 웹을 같이 설계하고 구현했습니다. 학습용 음원을 모으고 1·2차 검수해 AI팀에 넘기는 라벨링 웹을 만들었습니다. 현장 음향·영상 연동 평가에서 팀은 침입 21건을 모두 탐지했고, 2026 AI·SW중심대학 우수작품 경진대회에서 최우수상(정보통신기획평가원장상)을 받았습니다. 소스코드 비공개. | FastAPI, PostgreSQL, MinIO, Docker |
 | **[성공](https://github.com/aniseongu/skku-notice-platform)** | 성균관대 공지와 인턴 공고를 한곳에 모아 보는 다중 사용자 [웹 앱](https://skku-notice-platform.pages.dev/)입니다(시험 중). 흩어진 공지와 마감을 모으고, 사용자가 직접 넣은 AI 키로 공지가 나에게 맞는지 판정해 휴대폰과 PC에 웹 푸시로 알리고, 인턴 공고가 졸업 인턴십 요건에 맞는지도 확인해 줍니다. 계정별 저장과 행 수준 보안(RLS)으로 사용자 간 접근을 막고, 수집과 이미지 속 글자 인식(OCR)은 Oracle Cloud 무료 서버의 타이머로 돌립니다. | React, NestJS, Supabase, Python, Cloudflare Pages, Oracle Cloud |
+| **[EatsMine](https://github.com/Suuuuug/EatsMine)** | BC카드 Eat.pl AI 수익화 챌린지 공모전에 내려고 3명이 GitHub PR로 함께 만든 [웹 서비스](https://eats-mine.vercel.app)입니다. 지역과 제철 음식을 골라 맛집을 찾고, 다녀온 곳을 영토와 도감으로 모읍니다. 마이페이지·디자인 시스템, 도감·영토, 공개 공유, 지도 장소 검색 화면을 만들었고, 팀원 PR을 리뷰해 나만 보기 리뷰가 공개 순위에 잡히는 문제와 사진 위치 정보 노출 등을 찾았습니다. | Next.js, NestJS, Supabase, Drizzle, Vercel |
 | **[CarCheck Lab](https://github.com/aniseongu/carcheck-lab)** | 중고차 구매 전 위험을 점검하는 Android 앱입니다. 리콜·결함 신고·안전 등급과 구매 성향을 한 보고서로 묶었습니다. 공공 API가 빈 값을 주면 0점으로 치지 않고 기준값으로 채운 뒤 화면에 밝힙니다. | Kotlin, AWS Lambda, DynamoDB |
-| **[iCampus Plus](https://github.com/aniseongu/icampus-plus)** | 아캠체크를 바탕으로 아이캠퍼스 즐겨찾기 과목의 강의와 과제를 모아 보고, 마감 알림과 다크 모드를 제공하도록 개선한 브라우저 확장입니다. | JavaScript |
+| **[iCampus Plus](https://github.com/aniseongu/icampus-plus)** | 아캠체크를 바탕으로 아이캠퍼스 즐겨찾기 과목의 강의와 과제를 모아 보고, 마감 알림과 다크 모드를 제공하도록 개선한 브라우저 확장입니다. Chrome 웹 스토어에 게시해 580건 넘게 설치됐고, 사용자 제보를 받아 계속 고치고 있습니다. | JavaScript |
 | **[Xycar ROS Line Tracer](https://github.com/aniseongu/Xycar-ROS-Line-Tracer)** | SCAR 자율주행 동아리에서 자이카 실차의 카메라로 검은 선을 따라가는 PID 주행을 했습니다. 2026년에 C++14로 다시 작성했습니다. | ROS Noetic, OpenCV, C++ |
 | **[직원관리 웹](https://github.com/aniseongu/employee-management-assignment)** | ERD를 바탕으로 직원 등록·수정과 재직 상태 변경 이력을 관리합니다. 허용되지 않는 상태 변경은 서버에서 막습니다. | Express, PostgreSQL |
 
@@ -46,7 +47,7 @@
 
 ### Awards
 
-- (2026.11 예정) 2026 AI·SW중심대학 우수작품 경진대회 본상 수상 예정, RoboViewX 팀 (훈격은 11월 25일 시상식에서 공개)
+- (2026.11.25) 2026 AI·SW중심대학 우수작품 경진대회 최우수상(정보통신기획평가원장상), RoboViewX 팀 · [수상 결과](https://www.swuniv.kr/72/?bmode=view&idx=175954332) · [전자신문](https://www.etnews.com/20261125000418)
 - (2026.06.11) 성균色 인성 에세이 대회 우수상, 성균관대학교 성균인성교육센터
 
 ### Certifications
