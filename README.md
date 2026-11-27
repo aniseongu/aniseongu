@@ -48,7 +48,7 @@
 
 ### Awards
 
-- (2026.11.25) 2026 AI·SW중심대학 우수작품 경진대회 최우수상(정보통신기획평가원장상), RoboViewX 팀 · [수상 결과](https://www.swuniv.kr/72/?bmode=view&idx=175954332) · [전자신문](https://www.etnews.com/20261125000418)
+- (2026.11.25) 2026 AI·SW중심대학 우수작품 경진대회 최우수상(정보통신기획평가원장상), 성균관대 캐치캐치 팀 · [수상 결과](https://www.swuniv.kr/72/?bmode=view&idx=175954332) · [전자신문](https://www.etnews.com/20261125000418)
 - (2026.06.11) 성균色 인성 에세이 대회 최우수상, 성균관대학교 성균인성교육센터
 
 ### Certifications
